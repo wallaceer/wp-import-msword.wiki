@@ -37,6 +37,7 @@ You can configure the plugin with this informations:
 
 When you have configured the plugin you have to go to the import section "Word Import" and
 1. Load the documents
+![Upload files and create content](https://blog.waltersanti.info/wp-content/uploads/2023/07/wordpress-word-import-upload-create-content-2048x794.png)
 2. Click on "Upload"
 3. Read the message results or the log in case of errors
 4. Verify the contents created
