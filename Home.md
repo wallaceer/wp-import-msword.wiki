@@ -3,9 +3,13 @@ Whit this plugin you can create a Page or Post in your Wordpress site reading co
 You can use .docx or .doc extension, but the preferred format is DOCX; docx is the more tested format.
 The plugin has four section in the WP backend
 - Word Import, used for importing documents and create contents
+![Upload files and create content](https://blog.waltersanti.info/wp-content/uploads/2023/07/wordpress-word-import-upload-create-content-2048x794.png)
 - Configuration, for configuring plugin
+![configuration](https://blog.waltersanti.info/wp-content/uploads/2023/07/wordpress-word-import-configuration-1-2048x1569.png)
 - Logs, for reading import register
+![logs](https://blog.waltersanti.info/wp-content/uploads/2023/07/wordpress-word-import-logs-2048x661.png)
 - Help, for reading this guide
+![help](https://blog.waltersanti.info/wp-content/uploads/2023/07/wordpress-word-import-help-2048x1393.png)
 
 ## How it works
 You can configure the plugin with this informations:
